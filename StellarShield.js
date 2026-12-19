@@ -31,7 +31,7 @@
 // Changes to existing images are undoable (Ctrl+Z).
 // ============================================================================
 
-#feature-id    Utilities > StellarShield
+#feature-id    WannaBeHubble > StellarShield
 #feature-info  Restores galaxies and other non-stellar objects removed by a \
                star-removal tool, using Gaia cross-matching and morphology.
 
