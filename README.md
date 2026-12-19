@@ -39,7 +39,7 @@ Download `StellarShield.js`, then in PixInsight:
 1. Choose **Script > Feature Scripts... > Add**.
 2. Point it at the folder containing the file and click **Done**.
 
-The script appears under **Script > Utilities > StellarShield**. You can also run it once with **Script > Execute Script File...**.
+The script appears under **Script > WannaBeHubble > StellarShield**. You can also run it once with **Script > Execute Script File...**.
 
 ## Contributing
 
